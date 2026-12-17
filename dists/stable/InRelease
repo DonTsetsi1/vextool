@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: VEXTOOL
+Label: VEXTOOL Repository
+Suite: stable
+Codename: stable
+Architectures: all
+Components: main
+Description: Official VEXTOOL Termux Repository
+SHA256:
+ 0cbbe1cb7407e7ce7543803b30e9b3f8e2a18854511859c3849eaa602b2ab3fa 270 main/binary-all/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iQHPBAEBCAA5FiEEs83hNbjFGLQt65Zzu2vnUT5mWh4FAmsj9MobFIAAAAAABAAO
+bWFudTIsMi41KzEuMTEsMywyAAoJELtr51E+ZloeVxsL/RrMCFXWXUUPWkgBHO1w
+XkPZ99qk/RHNRH4U+yIhF2hCOdkQkEqTogIJBJf2IxhWh5Peo4lfdtm5L2YlU6DO
+HEYbOaveM4vyu2DGko+BcdV5ElWwxP96hxr1Dd69nX+4vqFQWJ3fPlbpZInTpm8h
+Vq7gYSw18HDURn6sPI4bT7ETIA1TBLeG9TLXtYPThnp0EcKAiD4LpSr+p+It+3qg
+Bzk4Bj5oSjYbfrrtd7fr0/gNmNsbCbAaw8PnEgrv0+DookwZIlhdJTAKAZgi05a5
+sT5vCDB8T///o/jGZ+9zOTkQxzVgSeE7BAGFKBynfMcxBOVIbGK4mCuIFLN0/Glp
+2ZQvgybSdJ7CwjgO6HC4r7FFyF1LTclVL+O6zyyVi8GWlZp/hcNADCWmd/xyy+AS
+s+LsbA8tcufmNU7vR5sT80jFmY27lJExtTl5rncc1a1ODnqTl31y+NAQctVejqR0
+eykFlBRmV7PGyImH7nIWHJml1q7eYQHIkfRH68DoflBHug==
+=OF4D
+-----END PGP SIGNATURE-----

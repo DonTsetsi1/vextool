@@ -1,0 +1,9 @@
+Package: vextool
+Version: 2.0.0
+Architecture: all
+Maintainer: DonTsetsi1
+Depends: python
+Description: Mobile cybersecurity dashboard for Termux
+Filename: pool/main/vextool_2.0.0_all.deb
+Size: 1936
+SHA256: 0ddd7b5da7162d83c386d13ea9f2f6231ba00a7b843f6970d880d24586f76f0d
